@@ -27,3 +27,10 @@ resource "aws_eip" "lb" {
   instance = aws_instance.example.id
   domain   = "vpc"
 }
+
+output id {
+  value=aws_instance_example.id
+}
+output public_ip{
+  value=aws_instance_example.id
+}
